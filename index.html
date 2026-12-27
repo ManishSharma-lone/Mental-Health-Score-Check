@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindCare – Student Mental Wellness Score Checker</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b><i class="fa-solid fa-leaf"></i> MindCare</b><span>Student Mental Wellness Score Checker</span></header>
+<main>
+<section id="home">
+  <div class="hero">
+    <div>
+      <h1>Your Digital Lifestyle. Your Mental Wellness.</h1>
+      <p>Understand how your daily habits, social media usage, sleep, study, and stress relate to your mental wellness.</p>
+      <button class="btn" id="start">Check My Score</button>
+    </div>
+    <svg class="art" viewBox="0 0 320 300" role="img" aria-label="A person meditating beneath a rising sun">
+      <circle cx="160" cy="140" r="130" fill="#e6defa"/><circle cx="160" cy="115" r="62" fill="#fff" opacity=".8"/>
+      <path d="M30 220q70-55 140-10t125-15q-30 75-135 75T30 220" fill="#8fd3cc"/>
+      <circle cx="160" cy="112" r="28" fill="#1d2b53"/>
+      <path d="M160 145c-38 0-40 45-46 72h92c-6-27-8-72-46-72" fill="#178f8a"/>
+      <path d="M125 165q-22 45-45 55M195 165q22 45 45 55" stroke="#178f8a" stroke-width="14" fill="none" stroke-linecap="round"/>
+      <path d="M85 235q75-45 150 0q-75 25-150 0" fill="#1d2b53"/>
+    </svg>
+  </div>
+  <div class="cards three">
+    <article><i class="fa-solid fa-person-walking"></i><h3>Lifestyle Analysis</h3><p>Sleep, study and movement in one place.</p></article>
+    <article><i class="fa-solid fa-mobile-screen"></i><h3>Digital Habits</h3><p>Platforms, screen hours and phone unlocks.</p></article>
+    <article><i class="fa-solid fa-spa"></i><h3>Wellness Insights</h3><p>A model-predicted score and everyday tips.</p></article>
+  </div>
+  <p class="note">This prediction is for information only. It is not a medical diagnosis or a substitute for professional advice.</p>
+</section>
+
+<section id="assess" hidden>
+  <form id="form" class="panel" novalidate>
+    <p id="stepText" aria-live="polite"></p>
+    <div class="progress"><div id="bar"></div></div>
+    <div id="steps"></div>
+    <p id="apiError" class="alert" role="alert" hidden></p>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="prev">Previous</button>
+      <button type="submit" class="btn" id="next">Next</button>
+    </div>
+  </form>
+  <div id="loader" role="status" hidden><div class="spin"></div><p>Calculating your score…</p></div>
+</section>
+
+<section id="results" hidden>
+  <div class="panel center">
+    <h2>Your wellness results</h2>
+    <div class="gauge">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="85"/><circle id="arc" cx="100" cy="100" r="85" pathLength="100"/></svg>
+      <div><strong id="score"></strong><span id="scale">predicted score</span></div>
+    </div>
+    <p id="summary"></p>
+  </div>
+  <h2>What you entered</h2>
+  <div class="cards five" id="life"></div>
+  <div class="panel">
+    <h2>General wellness ideas</h2>
+    <ul>
+      <li>Keep a regular sleep and wake time.</li>
+      <li>Take short breaks during study sessions.</li>
+      <li>Move your body in a way you enjoy.</li>
+      <li>Try phone-free time before bed or during meals.</li>
+      <li>If stress or low mood persists, talk to someone you trust or a counsellor.</li>
+    </ul>
+    <p class="note">These are general suggestions, not based on your score. This is not a medical diagnosis.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn ghost" id="again">Check Again</button>
+    <button class="btn" id="print">Print Results</button>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
