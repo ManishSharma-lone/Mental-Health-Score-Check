@@ -1,4 +1,4 @@
-const API_URL = "https://mental-health-score-check-wc8m.onrender.com";
+const API_URL = "https://mental-health-score-check-wc8m.onrender.com/predict";
 // Set to the top of your target scale (e.g. 10) once you have confirmed it in your dataset.
 const SCORE_MAX = null;
 
